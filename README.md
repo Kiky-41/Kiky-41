@@ -9,6 +9,7 @@ Research: power system optimization, economic dispatch, unit commitment, distrib
 | Year | Repo | Title | Venue | Link |
 |---|---|---|---|---|
 | 2026 | [IP-C-PDL](https://github.com/Kiky-41/IP-C-PDL) | IP-C-PDL: A chaos-embedded trust-region interior-point framework for constrained economic dispatch in large-scale power systems | *IJOCTA, 16(6), 2026* | [DOI](https://doi.org/10.36922/IJOCTA026310188) |
+| 2026 | [FCM-PbGA](https://github.com/Kiky-41/FCM-PbGA) | Structural feasibility handling in non-convex economic dispatch: Integrating fuzzy C-means clustering with a diagnostically-redesigned genetic algorithm | *IJOCTA, in press, 2026* | [DOI](https://doi.org/10.36922/IJOCTA026400306) |
 | 2026 | [VLIM-CBO-LF](https://github.com/Kiky-41/VLIM-CBO-LF) | Enhanced generator scheduling through the lambda iteration method with clone-based optimization and Lévy flight integration | *Clean Energy Science and Technology, 4(3), 735, 2026* | [DOI](https://doi.org/10.18686/cest735) |
 | 2026 | [FS-GSS-CBO-KS](https://github.com/Kiky-41/FS-GSS-CBO-KS) | A Robust Self-Adaptive Hybrid Framework for the Dynamic Economic Load Dispatch Problem | *JOIV, 10(3), 1307–1315, 2026* | [DOI](https://doi.org/10.62527/joiv.10.3.3814) |
 | 2025 | [GRASP-BLS](https://github.com/Kiky-41/GRASP-BLS) | A Greedy Adaptive and Backtracking Framework for Reducing Emission Costs in Generator Scheduling | *International Journal of Technology, 16(6), 2005–2024, 2025* | [DOI](https://doi.org/10.14716/ijtech.v16i6.7588) |
@@ -18,7 +19,6 @@ Research: power system optimization, economic dispatch, unit commitment, distrib
 | 2025 | [EMFO-SCA](https://github.com/Kiky-41/EMFO-SCA) | Reducing Operational Costs in Sulselbar’s 150 kV System with Electromagnetic Field and Sine-Cosine Optimization | *JAREE, 9(1), 2025* | [DOI](https://doi.org/10.12962/jaree.v9i1.458) |
 | 2024 | [EIC-AGC](https://github.com/Kiky-41/EIC-AGC) | Equal Incremental Cost Method with Adjustable Gamma Control to Solve Generator Scheduling | *Jurnal Infotel, 16(3), 2024* | [DOI](https://doi.org/10.20895/infotel.v16i3.1170) |
 | 2024 | [VLIM](https://github.com/Kiky-41/VLIM) | Vectorized Lambda Iteration Method for Swift Economic Dispatch Analysis | *Evergreen, 11(1), 435–447, 2024* | [DOI](https://doi.org/10.5109/7172306) |
-| 2026 | [FCM-PbGA](https://github.com/Kiky-41/FCM-PbGA) | Structural feasibility handling in non-convex economic dispatch: Integrating fuzzy C-means clustering with a diagnostically-redesigned genetic algorithm | *IJOCTA, in press, 2026* | [DOI](https://doi.org/10.36922/IJOCTA026400306) |
 
 ## Book
 
