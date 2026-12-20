@@ -9,9 +9,9 @@ Research: power system optimization, economic dispatch, unit commitment, distrib
 | Year | Repo | Title | Venue | Link |
 |---|---|---|---|---|
 | 2027 | [FCM-PbGA](https://github.com/Kiky-41/FCM-PbGA) | Structural feasibility handling in non-convex economic dispatch: Integrating fuzzy C-means clustering with a diagnostically-redesigned genetic algorithm | *IJOCTA, in press, 2027* | [DOI](https://doi.org/10.36922/IJOCTA026400306) |
-| 2027 | [GRU](https://github.com/Kiky-41/Fractal-GRU-Load-Forecasting) | Forecasting Daily Electricity Load using Machine Learning Approaches: Case Study in Indonesia | *JOIV, 11(3), May 2027 (accepted)* | |
-| 2027 | [GE](https://github.com/Kiky-41/GE-Energy-Forecasting) | Grammatical Evolution for Short- and Long-Term Electricity Consumption Forecasting in Indonesia | *IJTech, accepted* | |
-| 2027 | [MODI](https://github.com/Kiky-41/MODI-Economic-Dispatch) | A Discretized Transportation-Based Methods Reformulation for Solving Quadratic Economic Dispatch Using Incremental Block Decomposition and MODI Optimization | *IJOCTA, accepted* | |
+| 2027 | [Fractal-GRU-Load-Forecasting](https://github.com/Kiky-41/Fractal-GRU-Load-Forecasting) | Forecasting Daily Electricity Load using Machine Learning Approaches: Case Study in Indonesia | *JOIV, 11(3), May 2027 (accepted)* | |
+| 2027 | [GE-Energy-Forecasting](https://github.com/Kiky-41/GE-Energy-Forecasting) | Grammatical Evolution for Short- and Long-Term Electricity Consumption Forecasting in Indonesia | *IJTech, accepted* | |
+| 2027 | [MODI-Economic-Dispatch](https://github.com/Kiky-41/MODI-Economic-Dispatch) | A Discretized Transportation-Based Methods Reformulation for Solving Quadratic Economic Dispatch Using Incremental Block Decomposition and MODI Optimization | *IJOCTA, accepted* | |
 | 2026 | [IP-C-PDL](https://github.com/Kiky-41/IP-C-PDL) | IP-C-PDL: A chaos-embedded trust-region interior-point framework for constrained economic dispatch in large-scale power systems | *IJOCTA, 16(6), 2026* | [DOI](https://doi.org/10.36922/IJOCTA026310188) |
 | 2026 | [VLIM-CBO-LF](https://github.com/Kiky-41/VLIM-CBO-LF) | Enhanced generator scheduling through the lambda iteration method with clone-based optimization and Lévy flight integration | *CEST, 4(3), 735, 2026* | [DOI](https://doi.org/10.18686/cest735) |
 | 2026 | [FS-GSS-CBO-KS](https://github.com/Kiky-41/FS-GSS-CBO-KS) | A Robust Self-Adaptive Hybrid Framework for the Dynamic Economic Load Dispatch Problem | *JOIV, 10(3), 1307–1315, 2026* | [DOI](https://doi.org/10.62527/joiv.10.3.3814) |
